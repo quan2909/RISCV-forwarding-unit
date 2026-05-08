@@ -1,0 +1,76 @@
+// Array Processing Program - RISC-V Hex
+// 
+// Bai toan thuc te: Xu ly mang so nguyen
+//   1. Khoi tao mang A[5] = {10, 25, 30, 15, 20}
+//   2. Luu vao memory
+//   3. Doc lai tu memory (load-use hazards)
+//   4. Tinh tong: sum = A[0]+A[1]+A[2]+A[3]+A[4] = 100
+//   5. Tinh hieu: diff = A[2] - A[0] = 20
+//   6. Gap doi: double_sum = sum + sum = 200
+//   7. Luu ket qua, doc lai va kiem tra
+//
+// Assembly:
+//   addi x1, x0, 10       # x1 = 10          (A[0])
+//   addi x2, x0, 25       # x2 = 25          (A[1])
+//   addi x3, x0, 30       # x3 = 30          (A[2])
+//   addi x4, x0, 15       # x4 = 15          (A[3])
+//   addi x5, x0, 20       # x5 = 20          (A[4])
+//   sw   x1, 0(x0)        # MEM[0] = 10
+//   sw   x2, 4(x0)        # MEM[4] = 25
+//   sw   x3, 8(x0)        # MEM[8] = 30
+//   sw   x4, 12(x0)       # MEM[12] = 15
+//   sw   x5, 16(x0)       # MEM[16] = 20
+//   lw   x10, 0(x0)       # x10 = 10         ← load A[0]
+//   lw   x11, 4(x0)       # x11 = 25         ← load A[1]
+//   add  x20, x10, x11    # x20 = 35         ← LOAD-USE on x11 + fwd x10
+//   lw   x12, 8(x0)       # x12 = 30         ← load A[2]
+//   add  x20, x20, x12    # x20 = 65         ← LOAD-USE on x12 + fwd x20
+//   lw   x13, 12(x0)      # x13 = 15         ← load A[3]
+//   add  x20, x20, x13    # x20 = 80         ← LOAD-USE on x13 + fwd x20
+//   lw   x14, 16(x0)      # x14 = 20         ← load A[4]
+//   add  x20, x20, x14    # x20 = 100 (sum)  ← LOAD-USE on x14 + fwd x20
+//   sub  x21, x12, x10    # x21 = 20 (diff)  ← fwd x12 MEM/WB
+//   add  x22, x20, x20    # x22 = 200 (2x)   ← fwd x20 both inputs
+//   sw   x20, 20(x0)      # MEM[20] = 100
+//   sw   x21, 24(x0)      # MEM[24] = 20
+//   sw   x22, 28(x0)      # MEM[28] = 200
+//   lw   x25, 20(x0)      # x25 = 100
+//   lw   x26, 24(x0)      # x26 = 20
+//   lw   x27, 28(x0)      # x27 = 200
+//   add  x28, x25, x26    # x28 = 120        ← LOAD-USE on x26 + fwd x25
+//   nop x4
+//
+// Expected results:
+//   x20=100, x21=20, x22=200, x25=100, x26=20, x27=200, x28=120
+00A00093
+01900113
+01E00193
+00F00213
+01400293
+00102023
+00202223
+00302423
+00402623
+00502823
+00002503
+00402583
+00B50A33
+00802603
+00CA0A33
+00C02683
+00DA0A33
+01002703
+00EA0A33
+40A60AB3
+014A0B33
+01402A23
+01502C23
+01602E23
+01402C83
+01802D03
+01C02D83
+01AC8E33
+00000013
+00000013
+00000013
+00000013

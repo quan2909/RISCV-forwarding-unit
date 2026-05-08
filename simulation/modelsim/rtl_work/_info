@@ -1,0 +1,471 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 d/home/quan/.gemini/antigravity/scratch/riscv_pipeline/simulation/modelsim
+valu
+Z1 !s110 1777171322
+!i10b 1
+!s100 e@>6U[PTlSLL?AA0:b5Sn0
+Z2 !s11b Dg1SIo80bB@j0V0VzS_@n1
+I6lX[71RdinlSMLcHB<EO?1
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1777089835
+8/home/quan/.gemini/antigravity/scratch/riscv_pipeline/rtl/alu.v
+F/home/quan/.gemini/antigravity/scratch/riscv_pipeline/rtl/alu.v
+!i122 38
+L0 6 36
+Z4 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z5 !s108 1777171322.000000
+!s107 /home/quan/.gemini/antigravity/scratch/riscv_pipeline/rtl/alu.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|/home/quan/.gemini/antigravity/scratch/riscv_pipeline/rtl/alu.v|
+!i113 1
+Z6 o-vlog01compat -work work
+Z7 tCvgOpt 0
+vbranch_comp
+R1
+!i10b 1
+!s100 a:a]CXNX5h[S8Vgaz7LB?3
+R2
+ImGQEXFKz76dCjfd^B84S;2
+R3
+R0
+Z8 w1777089863
+8/home/quan/.gemini/antigravity/scratch/riscv_pipeline/rtl/branch_comp.v
+F/home/quan/.gemini/antigravity/scratch/riscv_pipeline/rtl/branch_comp.v
+!i122 41
+L0 7 16
+R4
+r1
+!s85 0
+31
+R5
+!s107 /home/quan/.gemini/antigravity/scratch/riscv_pipeline/rtl/branch_comp.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|/home/quan/.gemini/antigravity/scratch/riscv_pipeline/rtl/branch_comp.v|
+!i113 1
+R6
+R7
+vcontrol_unit
+R1
+!i10b 1
+!s100 =X`X;UZndHT4aVT4?NjiK2
+R2
+IhUXKE[ihac=Gd`<j^J@z?2
+R3
+R0
+R8
+8/home/quan/.gemini/antigravity/scratch/riscv_pipeline/rtl/control_unit.v
+F/home/quan/.gemini/antigravity/scratch/riscv_pipeline/rtl/control_unit.v
+!i122 39
+L0 6 156
+R4
+r1
+!s85 0
+31
+R5
+!s107 /home/quan/.gemini/antigravity/scratch/riscv_pipeline/rtl/control_unit.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|/home/quan/.gemini/antigravity/scratch/riscv_pipeline/rtl/control_unit.v|
+!i113 1
+R6
+R7
+vdmem
+R1
+!i10b 1
+!s100 dQGfZDCZjJUU`Fl_[dzV10
+R2
+I>F9kT2bZ0@Nd`imRP^zSU3
+R3
+R0
+w1777089816
+8/home/quan/.gemini/antigravity/scratch/riscv_pipeline/rtl/dmem.v
+F/home/quan/.gemini/antigravity/scratch/riscv_pipeline/rtl/dmem.v
+!i122 47
+L0 7 29
+R4
+r1
+!s85 0
+31
+R5
+!s107 /home/quan/.gemini/antigravity/scratch/riscv_pipeline/rtl/dmem.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|/home/quan/.gemini/antigravity/scratch/riscv_pipeline/rtl/dmem.v|
+!i113 1
+R6
+R7
+vforwarding_unit
+R1
+!i10b 1
+!s100 BmdTM<d<7hmW[Y46VNR2Z2
+R2
+I84_BDe6NnYY^44zBJgLlC1
+R3
+R0
+Z9 w1777089941
+8/home/quan/.gemini/antigravity/scratch/riscv_pipeline/rtl/forwarding_unit.v
+F/home/quan/.gemini/antigravity/scratch/riscv_pipeline/rtl/forwarding_unit.v
+!i122 36
+L0 23 93
+R4
+r1
+!s85 0
+31
+R5
+!s107 /home/quan/.gemini/antigravity/scratch/riscv_pipeline/rtl/forwarding_unit.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|/home/quan/.gemini/antigravity/scratch/riscv_pipeline/rtl/forwarding_unit.v|
+!i113 1
+R6
+R7
+vhazard_detection
+R1
+!i10b 1
+!s100 L]@BF5@FUG>IV5R[^Q`eV3
+R2
+IX]:HQTT<bElzUd?F^WZ[k3
+R3
+R0
+R9
+8/home/quan/.gemini/antigravity/scratch/riscv_pipeline/rtl/hazard_detection.v
+F/home/quan/.gemini/antigravity/scratch/riscv_pipeline/rtl/hazard_detection.v
+!i122 37
+L0 20 26
+R4
+r1
+!s85 0
+31
+R5
+!s107 /home/quan/.gemini/antigravity/scratch/riscv_pipeline/rtl/hazard_detection.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|/home/quan/.gemini/antigravity/scratch/riscv_pipeline/rtl/hazard_detection.v|
+!i113 1
+R6
+R7
+vimem
+R1
+!i10b 1
+!s100 `c0EM2aO^E^3MW?2_n>SS2
+R2
+IGBdkN]<ek<>8L5L^@J8Y`0
+R3
+R0
+w1777165527
+8/home/quan/.gemini/antigravity/scratch/riscv_pipeline/rtl/imem.v
+F/home/quan/.gemini/antigravity/scratch/riscv_pipeline/rtl/imem.v
+!i122 46
+L0 7 23
+R4
+r1
+!s85 0
+31
+R5
+!s107 /home/quan/.gemini/antigravity/scratch/riscv_pipeline/rtl/imem.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|/home/quan/.gemini/antigravity/scratch/riscv_pipeline/rtl/imem.v|
+!i113 1
+R6
+R7
+vimm_gen
+R1
+!i10b 1
+!s100 85_=mf^Jn5FRk=B93m]Ia3
+R2
+IZ6AZoohBc2lBe2QY:dSdg1
+R3
+R0
+w1777089840
+8/home/quan/.gemini/antigravity/scratch/riscv_pipeline/rtl/imm_gen.v
+F/home/quan/.gemini/antigravity/scratch/riscv_pipeline/rtl/imm_gen.v
+!i122 40
+L0 7 35
+R4
+r1
+!s85 0
+31
+R5
+!s107 /home/quan/.gemini/antigravity/scratch/riscv_pipeline/rtl/imm_gen.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|/home/quan/.gemini/antigravity/scratch/riscv_pipeline/rtl/imm_gen.v|
+!i113 1
+R6
+R7
+vmux2
+R1
+!i10b 1
+!s100 PPna;^DP_I]GjAb[WAz?@1
+R2
+IUcd5LThg^OlT6jCeclFUR0
+R3
+R0
+w1777089795
+8/home/quan/.gemini/antigravity/scratch/riscv_pipeline/rtl/mux2.v
+F/home/quan/.gemini/antigravity/scratch/riscv_pipeline/rtl/mux2.v
+!i122 43
+L0 5 10
+R4
+r1
+!s85 0
+31
+R5
+!s107 /home/quan/.gemini/antigravity/scratch/riscv_pipeline/rtl/mux2.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|/home/quan/.gemini/antigravity/scratch/riscv_pipeline/rtl/mux2.v|
+!i113 1
+R6
+R7
+vmux4
+R1
+!i10b 1
+!s100 7H5;J=[O>`aLSAF42lk_J0
+R2
+Icea7ij:]ckTmHJ3kg43oe2
+R3
+R0
+w1777089800
+8/home/quan/.gemini/antigravity/scratch/riscv_pipeline/rtl/mux4.v
+F/home/quan/.gemini/antigravity/scratch/riscv_pipeline/rtl/mux4.v
+!i122 44
+L0 5 20
+R4
+r1
+!s85 0
+31
+R5
+!s107 /home/quan/.gemini/antigravity/scratch/riscv_pipeline/rtl/mux4.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|/home/quan/.gemini/antigravity/scratch/riscv_pipeline/rtl/mux4.v|
+!i113 1
+R6
+R7
+vpc
+R1
+!i10b 1
+!s100 iUj8D2imW5GRMREXU?;9k1
+R2
+IBSj@LR9hJk[FKAh:iEmIi3
+R3
+R0
+w1777089804
+8/home/quan/.gemini/antigravity/scratch/riscv_pipeline/rtl/pc.v
+F/home/quan/.gemini/antigravity/scratch/riscv_pipeline/rtl/pc.v
+!i122 45
+L0 6 18
+R4
+r1
+!s85 0
+31
+R5
+!s107 /home/quan/.gemini/antigravity/scratch/riscv_pipeline/rtl/pc.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|/home/quan/.gemini/antigravity/scratch/riscv_pipeline/rtl/pc.v|
+!i113 1
+R6
+R7
+vpipe_reg_ex_mem
+R1
+!i10b 1
+!s100 B9g7S[Ph6`SE>YQ?V`c1[1
+R2
+I>F7<5n?2X<MfjXjzbd>O_1
+R3
+R0
+Z10 w1777089897
+8/home/quan/.gemini/antigravity/scratch/riscv_pipeline/rtl/pipe_reg_ex_mem.v
+F/home/quan/.gemini/antigravity/scratch/riscv_pipeline/rtl/pipe_reg_ex_mem.v
+!i122 50
+L0 6 48
+R4
+r1
+!s85 0
+31
+R5
+!s107 /home/quan/.gemini/antigravity/scratch/riscv_pipeline/rtl/pipe_reg_ex_mem.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|/home/quan/.gemini/antigravity/scratch/riscv_pipeline/rtl/pipe_reg_ex_mem.v|
+!i113 1
+R6
+R7
+vpipe_reg_id_ex
+R1
+!i10b 1
+!s100 =XE?K11bM>kRV06IRaZ8L2
+R2
+IC2F0]bNP7AT;9=2UXV?DP0
+R3
+R0
+Z11 w1777165638
+8/home/quan/.gemini/antigravity/scratch/riscv_pipeline/rtl/pipe_reg_id_ex.v
+F/home/quan/.gemini/antigravity/scratch/riscv_pipeline/rtl/pipe_reg_id_ex.v
+!i122 49
+L0 7 99
+R4
+r1
+!s85 0
+31
+R5
+!s107 /home/quan/.gemini/antigravity/scratch/riscv_pipeline/rtl/pipe_reg_id_ex.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|/home/quan/.gemini/antigravity/scratch/riscv_pipeline/rtl/pipe_reg_id_ex.v|
+!i113 1
+R6
+R7
+vpipe_reg_if_id
+R1
+!i10b 1
+!s100 :;cBKMbZFzT;_zeWXnigV0
+R2
+IIA]4GL6laDPZhPBPM;QVo1
+R3
+R0
+R11
+8/home/quan/.gemini/antigravity/scratch/riscv_pipeline/rtl/pipe_reg_if_id.v
+F/home/quan/.gemini/antigravity/scratch/riscv_pipeline/rtl/pipe_reg_if_id.v
+!i122 48
+L0 7 33
+R4
+r1
+!s85 0
+31
+R5
+!s107 /home/quan/.gemini/antigravity/scratch/riscv_pipeline/rtl/pipe_reg_if_id.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|/home/quan/.gemini/antigravity/scratch/riscv_pipeline/rtl/pipe_reg_if_id.v|
+!i113 1
+R6
+R7
+vpipe_reg_mem_wb
+R1
+!i10b 1
+!s100 DL>=YCoPikb>o[T=iBc5I0
+R2
+IVA`k_le;BMob5D5eZ[I>]2
+R3
+R0
+R10
+8/home/quan/.gemini/antigravity/scratch/riscv_pipeline/rtl/pipe_reg_mem_wb.v
+F/home/quan/.gemini/antigravity/scratch/riscv_pipeline/rtl/pipe_reg_mem_wb.v
+!i122 51
+L0 6 40
+R4
+r1
+!s85 0
+31
+R5
+!s107 /home/quan/.gemini/antigravity/scratch/riscv_pipeline/rtl/pipe_reg_mem_wb.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|/home/quan/.gemini/antigravity/scratch/riscv_pipeline/rtl/pipe_reg_mem_wb.v|
+!i113 1
+R6
+R7
+vreg_file
+R1
+!i10b 1
+!s100 <NhMk4=@jT8iJf<_JLEFb0
+R2
+ID56iJngEdZSBIog31UjeH1
+R3
+R0
+w1777165825
+8/home/quan/.gemini/antigravity/scratch/riscv_pipeline/rtl/reg_file.v
+F/home/quan/.gemini/antigravity/scratch/riscv_pipeline/rtl/reg_file.v
+!i122 42
+L0 8 37
+R4
+r1
+!s85 0
+31
+R5
+!s107 /home/quan/.gemini/antigravity/scratch/riscv_pipeline/rtl/reg_file.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|/home/quan/.gemini/antigravity/scratch/riscv_pipeline/rtl/reg_file.v|
+!i113 1
+R6
+R7
+vriscv_pipeline
+R1
+!i10b 1
+!s100 b^e3B36aNV`8JCfG`6cEm3
+R2
+IoT[aAbHVAk=>NJgoJ?gzY0
+R3
+R0
+w1777165808
+8/home/quan/.gemini/antigravity/scratch/riscv_pipeline/rtl/top_pipeline.v
+F/home/quan/.gemini/antigravity/scratch/riscv_pipeline/rtl/top_pipeline.v
+!i122 52
+L0 13 455
+R4
+r1
+!s85 0
+31
+R5
+!s107 /home/quan/.gemini/antigravity/scratch/riscv_pipeline/rtl/top_pipeline.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|/home/quan/.gemini/antigravity/scratch/riscv_pipeline/rtl/top_pipeline.v|
+!i113 1
+R6
+R7
+vtb_array_processing
+R1
+!i10b 1
+!s100 >V<MjMl`FohNQjEkPm]S53
+R2
+IllX2:^T:JAOJ26@UdhNbf0
+R3
+R0
+w1777170789
+8/home/quan/.gemini/antigravity/scratch/riscv_pipeline/tb/tb_array_processing.v
+F/home/quan/.gemini/antigravity/scratch/riscv_pipeline/tb/tb_array_processing.v
+!i122 53
+L0 14 187
+R4
+r1
+!s85 0
+31
+R5
+!s107 /home/quan/.gemini/antigravity/scratch/riscv_pipeline/tb/tb_array_processing.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|/home/quan/.gemini/antigravity/scratch/riscv_pipeline/tb/tb_array_processing.v|
+!i113 1
+R6
+R7
+vtb_fibonacci
+!s110 1777170434
+!i10b 1
+!s100 3=j;LbS8W<QC3Dm:CB]LR1
+R2
+Ijg09:l<PF[c58Mo?Q6JCz2
+R3
+R0
+w1777170200
+8/home/quan/.gemini/antigravity/scratch/riscv_pipeline/tb/tb_fibonacci.v
+F/home/quan/.gemini/antigravity/scratch/riscv_pipeline/tb/tb_fibonacci.v
+!i122 35
+L0 8 161
+R4
+r1
+!s85 0
+31
+!s108 1777170434.000000
+!s107 /home/quan/.gemini/antigravity/scratch/riscv_pipeline/tb/tb_fibonacci.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|/home/quan/.gemini/antigravity/scratch/riscv_pipeline/tb/tb_fibonacci.v|
+!i113 1
+R6
+R7
+vtb_forwarding_unit
+!s110 1777169843
+!i10b 1
+!s100 aJ>lf0VG7z;1?930zKnf00
+R2
+I>0lI3426m25nz^7f59>bk3
+R3
+R0
+w1777090076
+8/home/quan/.gemini/antigravity/scratch/riscv_pipeline/tb/tb_forwarding_unit.v
+F/home/quan/.gemini/antigravity/scratch/riscv_pipeline/tb/tb_forwarding_unit.v
+!i122 17
+L0 8 242
+R4
+r1
+!s85 0
+31
+!s108 1777169843.000000
+!s107 /home/quan/.gemini/antigravity/scratch/riscv_pipeline/tb/tb_forwarding_unit.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|/home/quan/.gemini/antigravity/scratch/riscv_pipeline/tb/tb_forwarding_unit.v|
+!i113 1
+R6
+R7

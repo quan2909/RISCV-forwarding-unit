@@ -1,0 +1,497 @@
+{
+	"partitions" : [
+		{
+			"name" : "Top",
+			"pins" : [
+				{
+					"name" : "debug_pc[2]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_pc[3]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_pc[4]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_pc[5]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_pc[6]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_pc[7]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_pc[8]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_pc[9]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_pc[10]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_pc[11]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_pc[12]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_pc[13]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_pc[14]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_pc[15]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_pc[16]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_pc[17]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_pc[18]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_pc[19]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_pc[20]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_pc[21]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_pc[22]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_pc[23]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_pc[24]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_pc[25]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_pc[26]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_pc[27]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_pc[28]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_pc[29]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_pc[30]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_pc[31]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_inst[4]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_inst[5]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_inst[7]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_inst[8]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_inst[9]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_inst[10]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_inst[13]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_inst[15]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_inst[16]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_inst[17]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_inst[18]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_inst[20]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_inst[21]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_inst[22]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_inst[23]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_inst[24]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_alu_result[0]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_alu_result[1]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_alu_result[2]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_alu_result[3]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_alu_result[4]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_alu_result[5]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_alu_result[6]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_alu_result[7]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_alu_result[8]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_alu_result[9]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_alu_result[10]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_alu_result[11]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_alu_result[12]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_alu_result[13]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_alu_result[14]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_alu_result[15]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_alu_result[16]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_alu_result[17]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_alu_result[18]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_alu_result[19]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_alu_result[20]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_alu_result[21]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_alu_result[22]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_alu_result[23]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_alu_result[24]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_alu_result[25]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_alu_result[26]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_alu_result[27]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_alu_result[28]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_alu_result[29]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_alu_result[30]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_alu_result[31]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_wb_data[0]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_wb_data[1]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_wb_data[2]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_wb_data[3]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_wb_data[4]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_wb_data[5]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_wb_data[6]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_wb_data[7]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_wb_data[8]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_wb_data[9]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_wb_data[10]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_wb_data[11]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_wb_data[12]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_wb_data[13]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_wb_data[14]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_wb_data[15]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_wb_data[16]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_wb_data[17]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_wb_data[18]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_wb_data[19]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_wb_data[20]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_wb_data[21]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_wb_data[22]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_wb_data[23]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_wb_data[24]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_wb_data[25]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_wb_data[26]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_wb_data[27]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_wb_data[28]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_wb_data[29]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_wb_data[30]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_wb_data[31]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_wb_rd[0]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_wb_rd[1]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_wb_rd[2]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_wb_rd[3]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_wb_wen",
+					"strict" : false
+				},
+				{
+					"name" : "debug_forward_a[0]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_forward_a[1]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_forward_b[0]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_forward_b[1]",
+					"strict" : false
+				},
+				{
+					"name" : "debug_stall",
+					"strict" : false
+				},
+				{
+					"name" : "clk",
+					"strict" : false
+				},
+				{
+					"name" : "rst_n",
+					"strict" : false
+				}
+			]
+		}
+	]
+}

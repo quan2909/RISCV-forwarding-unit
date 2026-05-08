@@ -1,0 +1,48 @@
+// Fibonacci Program - RISC-V Assembly → Hex
+// Tính F(0) đến F(9) bằng chuỗi lệnh add liên tiếp
+// Mỗi lệnh add đều tạo data hazard → cần Forwarding Unit
+//
+// Assembly:
+//   addi x1,  x0, 0       # x1  = F(0) = 0
+//   addi x2,  x0, 1       # x2  = F(1) = 1
+//   add  x3,  x1, x2      # x3  = F(2) = 1    ← forward x1(MEM/WB), x2(EX/MEM)
+//   add  x4,  x2, x3      # x4  = F(3) = 2    ← forward x2(MEM/WB), x3(EX/MEM)
+//   add  x5,  x3, x4      # x5  = F(4) = 3    ← forward
+//   add  x6,  x4, x5      # x6  = F(5) = 5    ← forward
+//   add  x7,  x5, x6      # x7  = F(6) = 8    ← forward
+//   add  x8,  x6, x7      # x8  = F(7) = 13   ← forward
+//   add  x9,  x7, x8      # x9  = F(8) = 21   ← forward
+//   add  x10, x8, x9      # x10 = F(9) = 34   ← forward
+//   sw   x1,  0(x0)       # MEM[0]  = 0
+//   sw   x2,  4(x0)       # MEM[4]  = 1
+//   sw   x3,  8(x0)       # MEM[8]  = 1
+//   sw   x4,  12(x0)      # MEM[12] = 2
+//   sw   x5,  16(x0)      # MEM[16] = 3
+//   sw   x10, 20(x0)      # MEM[20] = 34
+//   lw   x11, 20(x0)      # x11 = 34           ← load from memory
+//   add  x12, x11, x10    # x12 = 34+34 = 68   ← LOAD-USE HAZARD (stall+forward)
+//   nop x4
+//
+// Expected: x1=0, x2=1, x3=1, x4=2, x5=3, x6=5, x7=8, x8=13, x9=21, x10=34, x11=34, x12=68
+00000093
+00100113
+002081B3
+00310233
+004182B3
+00520333
+006283B3
+00730433
+008384B3
+00940533
+00102023
+00202223
+00302423
+00402623
+00502823
+00A02A23
+01402583
+00A58633
+00000013
+00000013
+00000013
+00000013
